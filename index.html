@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Mind & Matter Initiative — an independent student-led publication exploring psychology, biology and society.">
+  <title>The Mind &amp; Matter Initiative</title>
+  <style>
+    :root {
+      --navy: #142c3b;
+      --ink: #20313a;
+      --ivory: #f4f1e9;
+      --paper: #fbfaf6;
+      --sage: #78928b;
+      --bronze: #a77e59;
+      --muted: #66736f;
+      --line: #d9ded7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    header {
+      background: var(--navy);
+      color: var(--ivory);
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.05rem;
+      letter-spacing: .08em;
+      line-height: 1.35;
+      max-width: 260px;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a {
+      color: var(--ivory);
+      text-decoration: none;
+      font-size: .88rem;
+    }
+    nav a:hover { color: #c8d6cf; }
+    .hero {
+      background: var(--ivory);
+      padding: 88px 8% 82px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      color: var(--bronze);
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-size: .75rem;
+      font-weight: bold;
+    }
+    h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: normal; }
+    h1 {
+      color: var(--navy);
+      font-size: clamp(2.5rem, 7vw, 5.1rem);
+      line-height: 1.08;
+      max-width: 850px;
+      margin: 18px 0;
+    }
+    .hero p {
+      max-width: 650px;
+      color: #52615d;
+      font-size: 1.12rem;
+    }
+    .hero-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 11px 19px;
+      background: var(--navy);
+      color: white;
+      text-decoration: none;
+      letter-spacing: .03em;
+      font-size: .9rem;
+    }
+    main { max-width: 1120px; margin: auto; padding: 0 7%; }
+    section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 8px 0 18px; }
+    .intro { max-width: 720px; color: var(--muted); }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 30px;
+    }
+    .pillar, .article {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 24px;
+    }
+    .pillar h3, .article h3 { color: var(--navy); font-size: 1.45rem; margin: 4px 0 10px; }
+    .number { color: var(--bronze); font-size: .78rem; letter-spacing: .12em; }
+    .library {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .article p, .pillar p { color: var(--muted); margin-bottom: 0; }
+    .note {
+      background: #edf1ec;
+      border-left: 3px solid var(--sage);
+      padding: 17px 20px;
+      color: #43544e;
+      margin-top: 25px;
+    }
+    footer {
+      background: var(--navy);
+      color: #e9e5dc;
+      padding: 34px 7%;
+      text-align: center;
+      font-size: .86rem;
+    }
+    footer p { margin: 5px 0; }
+    @media (max-width: 650px) {
+      header { padding: 16px 6%; }
+      nav { gap: 12px; }
+      nav a { font-size: .82rem; }
+      .hero { padding: 65px 7% 58px; }
+      main { padding: 0 7%; }
+      .pillars, .library { grid-template-columns: 1fr; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">THE MIND &amp; MATTER INITIATIVE</div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#focus">Our focus</a>
+      <a href="#library">Research library</a>
+      <a href="#standards">Standards</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow">An independent student-led publication</div>
+    <h1>Understanding people through science.</h1>
+    <p>Exploring the connections between psychology, biology and society — one question, one source and one idea at a time.</p>
+    <a class="hero-link" href="#library">Explore the research library</a>
+  </div>
+
+  <main>
+    <section id="about">
+      <div class="eyebrow">01 / About the initiative</div>
+      <h2>Curiosity, examined.</h2>
+      <p class="intro">The Mind &amp; Matter Initiative is an independent student-led publication created to make ideas about the human mind, the living body and the societies we build easier to explore. We aim to turn curiosity into careful reading, clear explanations and evidence-informed writing.</p>
+    </section>
+
+    <section id="focus">
+      <div class="eyebrow">02 / Our areas of focus</div>
+      <h2>Three connected perspectives.</h2>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="number">PILLAR 01</div>
+          <h3>Psychology</h3>
+          <p>Thought, emotion, learning, memory and human behaviour.</p>
+        </article>
+        <article class="pillar">
+          <div class="number">PILLAR 02</div>
+          <h3>Biology</h3>
+          <p>The brain, the body and the biological processes behind human life.</p>
+        </article>
+        <article class="pillar">
+          <div class="number">PILLAR 03</div>
+          <h3>Society</h3>
+          <p>Groups, culture, institutions and the forces that shape shared experiences.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="library">
+      <div class="eyebrow">03 / The research library</div>
+      <h2>The Human Experience Series</h2>
+      <p class="intro">Our first collection will explore questions at the intersection of mind, body and society. Articles will be added as research and writing are completed.</p>
+      <div class="library">
+        <article class="article">
+          <div class="number">001 · PSYCHOLOGY</div>
+          <h3>Why Do We Procrastinate?</h3>
+          <p>Exploring the psychological and cognitive processes involved in delaying tasks.</p>
+        </article>
+        <article class="article">
+          <div class="number">002 · BIOLOGY</div>
+          <h3>How Sleep Shapes Memory</h3>
+          <p>A look at the relationship between sleep, learning and memory.</p>
+        </article>
+        <article class="article">
+          <div class="number">003 · SOCIETY</div>
+          <h3>Why Do People Follow the Crowd?</h3>
+          <p>Considering social influence, group behaviour and conformity.</p>
+        </article>
+        <article class="article">
+          <div class="number">004 · PSYCHOLOGY</div>
+          <h3>How Emotions Influence Decisions</h3>
+          <p>Examining how emotion and reasoning interact during decision-making.</p>
+        </article>
+      </div>
+      <div class="note">The library is being developed. No article is presented as published research until it has been written, checked and properly referenced.</div>
+    </section>
+
+    <section id="standards">
+      <div class="eyebrow">04 / Editorial standards</div>
+      <h2>Evidence before certainty.</h2>
+      <p class="intro">We aim to use credible and traceable sources, distinguish established findings from interpretation, acknowledge limitations and correct errors transparently. Articles will include references so readers can explore the original material.</p>
+      <p class="intro">This is an educational student publication, not a clinical, medical or peer-reviewed academic journal. Our content is for learning and general information, not personal diagnosis or treatment.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>THE MIND &amp; MATTER INITIATIVE</strong></p>
+    <p>Psychology · Biology · Society</p>
+    <p>Independent learning. Thoughtful research. Clear communication.</p>
+  </footer>
+</body>
+</html>
