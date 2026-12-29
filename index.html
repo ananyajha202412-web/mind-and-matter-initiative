@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -61,7 +62,10 @@
       font-size: .75rem;
       font-weight: bold;
     }
-    h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: normal; }
+    h1, h2, h3 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: normal;
+    }
     h1 {
       color: var(--navy);
       font-size: clamp(2.5rem, 7vw, 5.1rem);
@@ -86,7 +90,11 @@
     }
     main { max-width: 1120px; margin: auto; padding: 0 7%; }
     section { padding: 64px 0; border-bottom: 1px solid var(--line); }
-    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 8px 0 18px; }
+    h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin: 8px 0 18px;
+    }
     .intro { max-width: 720px; color: var(--muted); }
     .pillars {
       display: grid;
@@ -99,8 +107,16 @@
       border: 1px solid var(--line);
       padding: 24px;
     }
-    .pillar h3, .article h3 { color: var(--navy); font-size: 1.45rem; margin: 4px 0 10px; }
-    .number { color: var(--bronze); font-size: .78rem; letter-spacing: .12em; }
+    .pillar h3, .article h3 {
+      color: var(--navy);
+      font-size: 1.45rem;
+      margin: 4px 0 10px;
+    }
+    .number {
+      color: var(--bronze);
+      font-size: .78rem;
+      letter-spacing: .12em;
+    }
     .library {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -139,6 +155,7 @@
     <div class="brand">THE MIND &amp; MATTER INITIATIVE</div>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="#founder">Founder</a>
       <a href="#focus">Our focus</a>
       <a href="#library">Research library</a>
       <a href="#standards">Standards</a>
@@ -159,8 +176,14 @@
       <p class="intro">The Mind &amp; Matter Initiative is an independent student-led publication created to make ideas about the human mind, the living body and the societies we build easier to explore. We aim to turn curiosity into careful reading, clear explanations and evidence-informed writing.</p>
     </section>
 
+    <section id="founder">
+      <div class="eyebrow">02 / Founder's note</div>
+      <h2>Founded with curiosity.</h2>
+      <p class="intro"><strong>Ananya</strong> is the Founder and Editor-in-Chief of The Mind &amp; Matter Initiative. She established the publication to explore the connections between psychology, biology and society, and to make evidence-informed ideas accessible through thoughtful, carefully referenced writing.</p>
+    </section>
+
     <section id="focus">
-      <div class="eyebrow">02 / Our areas of focus</div>
+      <div class="eyebrow">03 / Our areas of focus</div>
       <h2>Three connected perspectives.</h2>
       <div class="pillars">
         <article class="pillar">
@@ -182,7 +205,7 @@
     </section>
 
     <section id="library">
-      <div class="eyebrow">03 / The research library</div>
+      <div class="eyebrow">04 / The research library</div>
       <h2>The Human Experience Series</h2>
       <p class="intro">Our first collection will explore questions at the intersection of mind, body and society. Articles will be added as research and writing are completed.</p>
       <div class="library">
@@ -211,7 +234,7 @@
     </section>
 
     <section id="standards">
-      <div class="eyebrow">04 / Editorial standards</div>
+      <div class="eyebrow">05 / Editorial standards</div>
       <h2>Evidence before certainty.</h2>
       <p class="intro">We aim to use credible and traceable sources, distinguish established findings from interpretation, acknowledge limitations and correct errors transparently. Articles will include references so readers can explore the original material.</p>
       <p class="intro">This is an educational student publication, not a clinical, medical or peer-reviewed academic journal. Our content is for learning and general information, not personal diagnosis or treatment.</p>
